@@ -1,0 +1,27 @@
+experiment_name: core_random_clean
+description: "контроль без дубликатов, 947"
+split_type: random_clean
+split_seed: 42
+seeds: [42, 123, 2026]
+folds: [1, 2, 3]
+
+model:
+  name: resnet18
+  pretrained: false
+  num_classes: 10
+
+training:
+  epochs: 30
+  batch_size: 32
+  lr: 0.001
+  weight_decay: 0.0001
+  scheduler: cosine
+  eta_min: 0.00001
+  use_amp: true
+
+augmentation:
+  spec_augment: false
+  freq_mask_param: 16
+  time_mask_param: 80
+  n_freq_masks: 2
+  n_time_masks: 2
