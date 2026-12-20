@@ -1,8 +1,11 @@
-torch==2.14.1
+#версии с kaggle t4
+torch==2.11.0
 torchaudio==2.11.0
-torchvision
-numpy
-soundfile
-kagglehub
-scikit-learn
-matplotlib
+torchvision==0.26.0
+scikit-learn==1.6.1
+mlflow==3.19.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+soundfile>=0.12.1
+kagglehub>=0.3.0
+PyYAML>=6.0.1

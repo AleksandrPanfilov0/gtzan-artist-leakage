@@ -1,0 +1,37 @@
+{
+  "experiment_name": "specaug_sturm_filtered",
+  "split_type": "sturm_filtered",
+  "n_runs": 9,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "per_seed_accuracy": [
+    65.35977166891992,
+    62.61312236075643,
+    61.55558893729241
+  ],
+  "accuracy_mean": 63.17616098898959,
+  "accuracy_std": 1.9635964291486263,
+  "macro_f1_mean": 62.850754768542714,
+  "macro_f1_std": 2.0360859586665248,
+  "ece_mean": 0.211570028895401,
+  "ece_std": 0.016787701433610476,
+  "test_loss_mean": 1.4550108774909105,
+  "test_loss_std": 0.06343811812078176,
+  "total_gpu_time_sec": 1256.6670989990234,
+  "env": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torchaudio": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "cuda_available": "True",
+    "gpu": "Tesla T4"
+  }
+}

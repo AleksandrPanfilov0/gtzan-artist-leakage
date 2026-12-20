@@ -1,0 +1,37 @@
+{
+  "experiment_name": "core_sturm_filtered",
+  "split_type": "sturm_filtered",
+  "n_runs": 9,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "per_seed_accuracy": [
+    61.45377463989451,
+    59.543671657236324,
+    59.756647138350615
+  ],
+  "accuracy_mean": 60.25136447849382,
+  "accuracy_std": 1.0467484349492477,
+  "macro_f1_mean": 59.941109581536075,
+  "macro_f1_std": 1.2643393173998707,
+  "ece_mean": 0.24885259101254464,
+  "ece_std": 0.010588010890909005,
+  "test_loss_mean": 1.719893853279947,
+  "test_loss_std": 0.12287257284956642,
+  "total_gpu_time_sec": 1258.4839737415314,
+  "env": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torchaudio": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "cuda_available": "True",
+    "gpu": "Tesla T4"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "experiment_name": "core_random_full",
+  "split_type": "random_full",
+  "n_runs": 9,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "per_seed_accuracy": [
+    80.98098098098099,
+    80.58058058058059,
+    81.48148148148148
+  ],
+  "accuracy_mean": 81.01434768101434,
+  "accuracy_std": 0.4513763516339195,
+  "macro_f1_mean": 80.87254371446754,
+  "macro_f1_std": 0.5347212920970622,
+  "ece_mean": 0.09335644347770315,
+  "ece_std": 0.001939574498093536,
+  "test_loss_mean": 0.7470186427111303,
+  "test_loss_std": 0.01216944913293419,
+  "total_gpu_time_sec": 1248.7203271389008,
+  "env": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torchaudio": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "cuda_available": "True",
+    "gpu": "Tesla T4"
+  }
+}
